@@ -179,6 +179,7 @@ Source code, images and documentation available on \[GitHub Repository]
 
 ## References / Resources
 
+
 ### Hardware:
 
 * ESP32-WROOM: \[Optimus Digital]
