@@ -83,8 +83,8 @@ void loop()
 // #include <WiFi.h>  // Pentru ESP32
 // // #include <ESP8266WiFi.h> // Decomentează dacă folosești ESP8266
 
-// const char* ssid = "Net pt sarac";
-// const char* password = "filipinezul44";
+// const char* ssid = "YOUR_WIFI_SSID";
+// const char* password = "YOUR_WIFI_PASSWORD";
 
 // void setup() {
 //   Serial.begin(115200);
